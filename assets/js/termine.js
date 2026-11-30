@@ -124,8 +124,7 @@ window.HIKI_TERMINE = [
   { datum: "2027-01-29", zeit: "20:00 Uhr", titel: "Maskiertes Weiber- und Dirndlkranzl mit der Musikgruppe Söör", ort: "Trachtenheim Hittenkirchen" },
   { datum: "2027-02-03", zeit: "19:30 Uhr", titel: "Volkstanzkurs für Jugendliche", ort: "Trachtenheim Hittenkirchen" },
   { datum: "2027-02-08", zeit: "20:00 Uhr", titel: "Volkstanz am Rosenmontag mit der Rottauer Tanzlmusi", ort: "Trachtenheim Hittenkirchen" },
-  { datum: "2027-02-10", zeit: "18:30 Uhr", titel: "Gelegenheit zum Fischessen", ort: "Trachtenheim Hittenkirchen" },
-  { datum: "2027-02-10", zeit: "20:00 Uhr", titel: "Politischer Aschermittwoch mit Staatsministerin Michaela Kaniber", ort: "Trachtenheim Hittenkirchen" },
+  { datum: "2027-03-10", zeit: "18:30 Uhr Fischessen, ab 20:00 Uhr Staatsministerin Kaniber", titel: "Fischessen & Politischer Aschermittwoch mit Staatsministerin Michaela Kaniber", ort: "Trachtenheim Hittenkirchen" },
 
   /* ---------- Programm 2027 – Frühjahr / Sommer ------------------------ */
 
