@@ -159,7 +159,7 @@ window.HIKI_TERMINE = [
 
   /* ---------- Programm 2027 – Advent / Weihnachten --------------------- */
 
-  { datum: "2027-12-11", zeit: "19:30 Uhr", titel: "Weihnachtsfeier vom Trachtenverein", ort: "Trachtenheim Hittenkirchen" },
+  { datum: "2027-12-11", zeit: "19:00 Uhr", titel: "Weihnachtsfeier vom Trachtenverein", ort: "Trachtenheim Hittenkirchen" },
   { datum: "2027-12-26", zeit: "19:30 Uhr", titel: "Christbaumversteigerung", ort: "Fischerwirt in Weisham" }
 
 ];
